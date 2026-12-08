@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Qué es el diseño UX, qué es el diseño UI, en qué se diferencian y cuáles son sus elementos principales.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Fundamentos | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html" class="activo" aria-current="page">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+        <section class="page-intro" aria-labelledby="titulo-pagina">
+            <div>
+                <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> › <span aria-current="page">Fundamentos</span></nav>
+                <span class="eyebrow">Módulo 01 · Nivel básico</span>
+                <h1 id="titulo-pagina">Fundamentos de UX/UI</h1>
+                <p class="lead">Antes de diseñar pantallas es necesario comprender a quién se diseña y para qué. Aquí repasamos los conceptos esenciales de ambas disciplinas.</p>
+            </div>
+            <img src="IMG/hero.svg" width="260" height="214" alt="Ilustración de un boceto que se transforma en una interfaz terminada">
+        </section>
+
+        <!-- Contenido principal (2fr) y barra lateral (1fr) con CSS Grid -->
+        <div class="columnas">
+            <div>
+                <section class="section" id="que-es-ux" aria-labelledby="titulo-ux">
+                    <h2 id="titulo-ux">¿Qué es la Experiencia de Usuario (UX)?</h2>
+                    <!-- Imagen flotante: el texto la rodea (float: left) -->
+                    <img class="foto-flotante" src="IMG/iceberg-ux-ui.svg" width="520" height="440" alt="Diagrama del iceberg: arriba del agua colores, tipografía y botones; debajo investigación, arquitectura de información, flujos, usabilidad y estrategia">
+                    <p>La <strong>experiencia de usuario</strong> (<abbr title="User Experience">UX</abbr>) es el conjunto de percepciones y respuestas de una persona cuando usa, o espera usar, un producto, sistema o servicio. Así la define la norma internacional <strong>ISO 9241-210</strong>.</p>
+                    <p>El término se popularizó a inicios de los años noventa gracias a <strong>Don Norman</strong>, quien en Apple adoptó el cargo de <em>User Experience Architect</em> para referirse a todo lo que vive una persona con un producto, no solo a su pantalla.</p>
+                    <p>El diseño UX trabaja en lo que no siempre se ve: investiga necesidades, organiza la información, define los flujos de navegación y verifica que las tareas se puedan completar sin esfuerzo. Por eso se compara con un iceberg: la mayor parte del trabajo está debajo de la superficie.</p>
+                    <!-- clear: both devuelve el contenido al flujo normal -->
+                    <div class="nota limpiar">
+                        <span class="nota-icono" aria-hidden="true">💡</span>
+                        <p><strong>Idea clave:</strong> la experiencia no se “diseña” directamente; se diseñan las condiciones para que la experiencia sea buena.</p>
+                    </div>
+                </section>
+
+                <section class="section" id="que-es-ui" aria-labelledby="titulo-ui">
+                    <h2 id="titulo-ui">¿Qué es la Interfaz de Usuario (UI)?</h2>
+                    <p>La <strong>interfaz de usuario</strong> (<abbr title="User Interface">UI</abbr>) es el punto de contacto entre la persona y el sistema: todo lo que se ve, se toca o se escucha. El diseño UI se encarga de que esa capa sea clara, coherente y atractiva.</p>
+                    <p>Sus elementos principales son:</p>
+                    <ul>
+                        <li><strong>Distribución (layout):</strong> cómo se organizan los bloques en la pantalla.</li>
+                        <li><strong>Jerarquía visual:</strong> tamaños, pesos y contrastes que indican qué es más importante.</li>
+                        <li><strong>Color:</strong> transmite identidad, estados (éxito, error) y guía la atención.</li>
+                        <li><strong>Tipografía:</strong> legibilidad y personalidad del producto.</li>
+                        <li><strong>Componentes:</strong> botones, formularios, menús, tarjetas e íconos reutilizables.</li>
+                        <li><strong>Microinteracciones:</strong> pequeñas respuestas visuales, como el cambio de color de un botón al pasar el puntero.</li>
+                    </ul>
+                </section>
+
+                <section class="section" id="diferencias" aria-labelledby="titulo-diferencias">
+                    <h2 id="titulo-diferencias">Diferencias entre UX y UI</h2>
+                    <p>Son disciplinas distintas pero complementarias. La siguiente tabla resume sus diferencias principales.</p>
+                    <!-- overflow-x: auto evita que la tabla rompa el diseño en celulares -->
+                    <div class="tabla-contenedor">
+                        <table>
+                            <caption>Comparación entre diseño UX y diseño UI</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Aspecto</th>
+                                    <th scope="col">Diseño UX</th>
+                                    <th scope="col">Diseño UI</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Enfoque</th>
+                                    <td>El problema, las necesidades y el recorrido de la persona.</td>
+                                    <td>La apariencia y la interacción con cada pantalla.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Pregunta clave</th>
+                                    <td>¿Es útil y fácil de usar?</td>
+                                    <td>¿Es claro, coherente y atractivo?</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Entregables</th>
+                                    <td>Investigación, personas, flujos, arquitectura de información, wireframes.</td>
+                                    <td>Mockups, guías de estilo, sistemas de diseño, prototipos visuales.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Cómo se mide</th>
+                                    <td>Tasa de éxito en tareas, tiempo, errores y satisfacción.</td>
+                                    <td>Consistencia visual, legibilidad, contraste y reconocimiento.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Analogía</th>
+                                    <td>Los planos y la distribución de una casa.</td>
+                                    <td>Los acabados, colores y muebles de la casa.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="section" id="planos" aria-labelledby="titulo-planos">
+                    <h2 id="titulo-planos">Los cinco planos de la experiencia</h2>
+                    <!-- Imagen flotante a la derecha -->
+                    <img class="foto-flotante foto-flotante-derecha" src="IMG/planos-garrett.svg" width="520" height="420" alt="Cinco capas apiladas: Estrategia, Alcance, Estructura, Esqueleto y Superficie, de lo abstracto a lo concreto">
+                    <p><strong>Jesse James Garrett</strong>, en su libro <em>The Elements of User Experience</em> (2002), propuso dividir el trabajo de diseño en cinco planos. Cada uno depende del anterior: se avanza de lo abstracto a lo concreto.</p>
+                    <ol>
+                        <li><strong>Estrategia:</strong> objetivos del negocio y necesidades de los usuarios.</li>
+                        <li><strong>Alcance:</strong> funciones y contenidos que tendrá el producto.</li>
+                        <li><strong>Estructura:</strong> cómo se organiza la información y cómo se navega.</li>
+                        <li><strong>Esqueleto:</strong> ubicación de botones, menús y bloques (wireframes).</li>
+                        <li><strong>Superficie:</strong> el diseño visual final que ve la persona.</li>
+                    </ol>
+                    <p class="limpiar">Si una decisión de la superficie (por ejemplo, un color) no responde a la estrategia, el producto pierde coherencia.</p>
+                </section>
+
+                <section class="section" id="panal" aria-labelledby="titulo-panal">
+                    <h2 id="titulo-panal">¿Cuándo una experiencia es buena?</h2>
+                    <p><strong>Peter Morville</strong> (2004) resumió las cualidades de una buena experiencia en siete facetas, conocidas como el <em>panal de la experiencia de usuario</em>:</p>
+                    <div class="grid-2">
+                        <article class="card"><h3>Útil</h3><p>Resuelve una necesidad real.</p></article>
+                        <article class="card"><h3>Usable</h3><p>Es fácil de aprender y de utilizar.</p></article>
+                        <article class="card"><h3>Deseable</h3><p>Genera una respuesta emocional positiva.</p></article>
+                        <article class="card"><h3>Encontrable</h3><p>La información se localiza sin esfuerzo.</p></article>
+                        <article class="card"><h3>Accesible</h3><p>Lo pueden usar personas con distintas capacidades.</p></article>
+                        <article class="card"><h3>Creíble</h3><p>Inspira confianza en quien lo usa.</p></article>
+                        <article class="card"><h3>Valioso</h3><p>Aporta valor a los usuarios y al negocio.</p></article>
+                        <article class="card"><h3>Roles en UX/UI</h3><p><span class="etiqueta">UX Researcher</span><span class="etiqueta etiqueta-coral">UX Designer</span><span class="etiqueta etiqueta-amarilla">UI Designer</span><span class="etiqueta etiqueta-menta">UX Writer</span></p></article>
+                    </div>
+                </section>
+            </div>
+
+            <!-- BARRA LATERAL con position: sticky -->
+            <aside class="lateral lateral-separada" aria-labelledby="titulo-indice">
+                <h2 id="titulo-indice">En esta página</h2>
+                <ul>
+                    <li><a href="#que-es-ux">¿Qué es UX?</a></li>
+                    <li><a href="#que-es-ui">¿Qué es UI?</a></li>
+                    <li><a href="#diferencias">Diferencias</a></li>
+                    <li><a href="#planos">Los cinco planos</a></li>
+                    <li><a href="#panal">Panal de la experiencia</a></li>
+                </ul>
+                <p><span class="etiqueta">Lectura: 6 min</span></p>
+            </aside>
+        </div>
+
+        <nav class="paginacion" aria-label="Páginas anterior y siguiente">
+            <a href="index.html"><span>← Anterior</span>Inicio</a>
+            <a class="siguiente" href="proceso.html"><span>Siguiente →</span>Proceso de diseño</a>
+        </nav>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

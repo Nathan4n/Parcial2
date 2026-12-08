@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Las ocho reglas de oro de Shneiderman, las diez heurísticas de Nielsen y un cuestionario para practicar.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Principios | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html" class="activo" aria-current="page">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+        <section class="page-intro" aria-labelledby="titulo-pagina">
+            <div>
+                <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> › <span aria-current="page">Principios</span></nav>
+                <span class="eyebrow">Módulo 03 · Nivel intermedio</span>
+                <h1 id="titulo-pagina">Principios y heurísticas</h1>
+                <p class="lead">Dos de los referentes más citados en interacción humano-computadora nos dejaron listas de principios para evaluar y mejorar cualquier interfaz. Selecciona cada principio para ver su explicación y un ejemplo.</p>
+            </div>
+            <img src="IMG/principios.svg" width="260" height="240" alt="Lista de verificación con casillas marcadas y una lupa">
+        </section>
+
+        <!-- 8 REGLAS DE ORO -->
+        <section class="section" id="shneiderman" aria-labelledby="titulo-shneiderman">
+            <span class="eyebrow">Ben Shneiderman · Designing the User Interface</span>
+            <h2 id="titulo-shneiderman">Las 8 reglas de oro del diseño de interfaces</h2>
+            <p>Ben Shneiderman, profesor de la Universidad de Maryland, publicó estas reglas en su libro <em>Designing the User Interface</em>. Siguen vigentes porque describen cómo piensan y actúan las personas frente a un sistema.</p>
+
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">1</span>Buscar la consistencia</summary>
+                <div class="acordeon-contenido">
+                    <p>Las acciones similares deben realizarse de la misma forma en todo el sistema: mismos términos, colores, íconos y ubicación de los elementos.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> el botón principal siempre es violeta y redondeado en todas las páginas.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">2</span>Buscar la usabilidad universal</summary>
+                <div class="acordeon-contenido">
+                    <p>Reconocer que los usuarios son diversos: novatos y expertos, distintas edades, capacidades y dispositivos. Ofrecer atajos a los expertos y explicaciones a los principiantes.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> un editor que permite usar el menú o el atajo <kbd>Ctrl</kbd> + <kbd>S</kbd> para guardar.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">3</span>Ofrecer retroalimentación informativa</summary>
+                <div class="acordeon-contenido">
+                    <p>Cada acción del usuario debe recibir una respuesta del sistema. Las acciones frecuentes requieren respuestas discretas; las importantes, respuestas más visibles.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> el mensaje “Pago realizado con éxito” después de comprar.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">4</span>Diseñar diálogos que conduzcan al cierre</summary>
+                <div class="acordeon-contenido">
+                    <p>Las secuencias de acciones deben tener un inicio, un desarrollo y un final claros, para que la persona sepa que terminó la tarea.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> un proceso de compra en pasos (carrito → envío → pago → confirmación).</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">5</span>Prevenir errores</summary>
+                <div class="acordeon-contenido">
+                    <p>Diseñar de modo que sea difícil equivocarse y, si ocurre un error, ofrecer instrucciones sencillas para corregirlo.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> desactivar el botón “Enviar” hasta que el formulario esté completo.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">6</span>Permitir deshacer acciones fácilmente</summary>
+                <div class="acordeon-contenido">
+                    <p>Saber que una acción se puede revertir reduce la ansiedad y anima a explorar.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> la opción “Deshacer” tras enviar un correo o eliminar un archivo.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">7</span>Mantener al usuario en control</summary>
+                <div class="acordeon-contenido">
+                    <p>Las personas deben sentir que ellas dirigen el sistema, y no al revés. Se deben evitar comportamientos inesperados.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> que un video no se reproduzca con sonido sin que el usuario lo decida.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">8</span>Reducir la carga de la memoria a corto plazo</summary>
+                <div class="acordeon-contenido">
+                    <p>La memoria humana es limitada; la interfaz debe mostrar la información necesaria en lugar de obligar a recordarla.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> mostrar el resumen del pedido en la pantalla de pago.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- 10 HEURÍSTICAS -->
+        <section class="section" id="nielsen" aria-labelledby="titulo-nielsen">
+            <span class="eyebrow">Jakob Nielsen · Nielsen Norman Group</span>
+            <h2 id="titulo-nielsen">Las 10 heurísticas de usabilidad</h2>
+            <p>Jakob Nielsen las desarrolló junto a Rolf Molich en 1990 y las refinó en 1994. Se llaman <em>heurísticas</em> porque son reglas generales y no pautas específicas; se usan para hacer <strong>evaluaciones heurísticas</strong>, en las que expertos revisan una interfaz buscando problemas.</p>
+
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">1</span>Visibilidad del estado del sistema</summary>
+                <div class="acordeon-contenido">
+                    <p>El sistema debe mantener informado al usuario sobre lo que está pasando, mediante respuestas apropiadas y en un tiempo razonable.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> una barra de progreso al subir un archivo.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">2</span>Relación entre el sistema y el mundo real</summary>
+                <div class="acordeon-contenido">
+                    <p>Usar el lenguaje, los conceptos y las convenciones del usuario, no la jerga técnica del sistema.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> el ícono de un carrito para las compras o de una papelera para eliminar.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">3</span>Control y libertad del usuario</summary>
+                <div class="acordeon-contenido">
+                    <p>Las personas a menudo se equivocan; necesitan una “salida de emergencia” clara para abandonar una acción no deseada.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> los botones “Cancelar” y “Atrás” en un formulario de varios pasos.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">4</span>Consistencia y estándares</summary>
+                <div class="acordeon-contenido">
+                    <p>Los usuarios no deberían preguntarse si palabras, situaciones o acciones distintas significan lo mismo. Hay que seguir las convenciones de la plataforma.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> el logotipo en la esquina superior izquierda siempre lleva a la página de inicio.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">5</span>Prevención de errores</summary>
+                <div class="acordeon-contenido">
+                    <p>Mejor que un buen mensaje de error es un diseño que evite que el problema ocurra.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> pedir confirmación antes de borrar una cuenta.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">6</span>Reconocer antes que recordar</summary>
+                <div class="acordeon-contenido">
+                    <p>Minimizar la carga de memoria haciendo visibles los elementos, las acciones y las opciones.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> mostrar las búsquedas recientes al hacer clic en el buscador.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">7</span>Flexibilidad y eficiencia de uso</summary>
+                <div class="acordeon-contenido">
+                    <p>Los aceleradores, invisibles para el novato, agilizan el trabajo del usuario experto.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> atajos de teclado o gestos personalizables.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">8</span>Diseño estético y minimalista</summary>
+                <div class="acordeon-contenido">
+                    <p>Las interfaces no deben contener información irrelevante; cada elemento extra compite con lo importante.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> una página de inicio de sesión que solo muestra usuario, contraseña y un botón.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">9</span>Ayudar a reconocer, diagnosticar y recuperarse de errores</summary>
+                <div class="acordeon-contenido">
+                    <p>Los mensajes de error deben expresarse en lenguaje sencillo, indicar el problema con precisión y sugerir una solución.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> “La contraseña debe tener al menos 8 caracteres” en lugar de “Error 422”.</p>
+                </div>
+            </details>
+            <details class="acordeon">
+                <summary><span class="acordeon-numero">10</span>Ayuda y documentación</summary>
+                <div class="acordeon-contenido">
+                    <p>Lo ideal es que el sistema no necesite explicación, pero puede ser necesario ofrecer documentación fácil de buscar y centrada en tareas.</p>
+                    <p class="ejemplo"><strong>Ejemplo:</strong> una sección de preguntas frecuentes o un glosario.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- CÓMO SE APLICAN EN ESTE SITIO -->
+        <section class="section" id="aplicacion" aria-labelledby="titulo-aplicacion">
+            <h2 id="titulo-aplicacion">¿Cómo se aplican en este sitio?</h2>
+            <p>Pixel &amp; Persona fue diseñado siguiendo estos mismos principios. La tabla muestra algunos ejemplos concretos.</p>
+            <div class="tabla-contenedor">
+                <table>
+                    <caption>Principios de Shneiderman (S) y Nielsen (N) aplicados en el sitio</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Principio</th>
+                            <th scope="col">Aplicación en Pixel &amp; Persona</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">S1 · N4 Consistencia</th><td>Mismo encabezado, menú, pie de página, colores y estilo de botones en todas las páginas, gracias a un único archivo CSS externo.</td></tr>
+                        <tr><th scope="row">N1 Estado del sistema</th><td>La página actual aparece resaltada en el menú y en las migas de pan; los enlaces cambian de color al pasar el puntero.</td></tr>
+                        <tr><th scope="row">S3 Retroalimentación</th><td>El cuestionario marca en verde las respuestas correctas y muestra el puntaje; el filtro de herramientas indica cuántos resultados se muestran.</td></tr>
+                        <tr><th scope="row">S5 · N5 Prevención de errores</th><td>El cuestionario avisa si falta responder alguna pregunta antes de calificar.</td></tr>
+                        <tr><th scope="row">S6 · N3 Deshacer y control</th><td>Botón “Reiniciar” en el cuestionario, tecla <kbd>Esc</kbd> para cerrar el menú y botón para volver arriba.</td></tr>
+                        <tr><th scope="row">S8 · N6 Reconocer antes que recordar</th><td>Índice lateral “En esta página” y enlaces “Anterior / Siguiente” al final de cada módulo.</td></tr>
+                        <tr><th scope="row">S2 Usabilidad universal</th><td>Diseño adaptable con media queries, enlace “Saltar al contenido”, textos alternativos y navegación con teclado.</td></tr>
+                        <tr><th scope="row">N8 Diseño minimalista</th><td>Paleta reducida, amplio espacio en blanco y contenido organizado en tarjetas.</td></tr>
+                        <tr><th scope="row">N9 Recuperarse de errores</th><td>Página 404 personalizada con enlaces para regresar al inicio.</td></tr>
+                        <tr><th scope="row">N10 Ayuda</th><td>Glosario de términos en la página de herramientas.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- CUESTIONARIO (JavaScript) -->
+        <section class="section" id="cuestionario" aria-labelledby="titulo-quiz">
+            <div class="section-heading">
+                <span class="eyebrow">Pon a prueba lo aprendido</span>
+                <h2 id="titulo-quiz">¿Qué heurística de Nielsen se aplica?</h2>
+                <p>Lee cada situación y elige la heurística que mejor la describe.</p>
+            </div>
+            <form class="quiz" id="quiz-form">
+                <fieldset class="quiz-pregunta" data-correcta="b">
+                    <legend>1. Al descargar una aplicación aparece “Descargando… 45 %”.</legend>
+                    <label><input type="radio" name="p1" value="a">Ayuda y documentación</label>
+                    <label><input type="radio" name="p1" value="b">Visibilidad del estado del sistema</label>
+                    <label><input type="radio" name="p1" value="c">Diseño estético y minimalista</label>
+                </fieldset>
+                <fieldset class="quiz-pregunta" data-correcta="c">
+                    <legend>2. Un formulario de registro incluye un botón “Cancelar” en cada paso.</legend>
+                    <label><input type="radio" name="p2" value="a">Relación con el mundo real</label>
+                    <label><input type="radio" name="p2" value="b">Flexibilidad y eficiencia de uso</label>
+                    <label><input type="radio" name="p2" value="c">Control y libertad del usuario</label>
+                </fieldset>
+                <fieldset class="quiz-pregunta" data-correcta="a">
+                    <legend>3. Antes de vaciar la papelera, el sistema pregunta “¿Deseas eliminar 12 archivos de forma permanente?”.</legend>
+                    <label><input type="radio" name="p3" value="a">Prevención de errores</label>
+                    <label><input type="radio" name="p3" value="b">Consistencia y estándares</label>
+                    <label><input type="radio" name="p3" value="c">Reconocer antes que recordar</label>
+                </fieldset>
+                <fieldset class="quiz-pregunta" data-correcta="b">
+                    <legend>4. Una tienda en línea usa el ícono de un carrito para indicar las compras.</legend>
+                    <label><input type="radio" name="p4" value="a">Ayuda y documentación</label>
+                    <label><input type="radio" name="p4" value="b">Relación entre el sistema y el mundo real</label>
+                    <label><input type="radio" name="p4" value="c">Prevención de errores</label>
+                </fieldset>
+                <fieldset class="quiz-pregunta" data-correcta="c">
+                    <legend>5. Un programa permite copiar con el menú o con <kbd>Ctrl</kbd> + <kbd>C</kbd>.</legend>
+                    <label><input type="radio" name="p5" value="a">Visibilidad del estado del sistema</label>
+                    <label><input type="radio" name="p5" value="b">Diseño estético y minimalista</label>
+                    <label><input type="radio" name="p5" value="c">Flexibilidad y eficiencia de uso</label>
+                </fieldset>
+                <p class="quiz-resultado" id="quiz-resultado" aria-live="polite">Selecciona una opción en cada pregunta y presiona «Revisar respuestas».</p>
+                <div class="quiz-botones">
+                    <button class="boton" type="submit">Revisar respuestas</button>
+                    <button class="boton boton-secundario" type="reset">Reiniciar</button>
+                </div>
+            </form>
+        </section>
+
+        <nav class="paginacion" aria-label="Páginas anterior y siguiente">
+            <a href="proceso.html"><span>← Anterior</span>Proceso de diseño</a>
+            <a class="siguiente" href="herramientas.html"><span>Siguiente →</span>Herramientas y glosario</a>
+        </nav>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

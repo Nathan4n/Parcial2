@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reseña de Nathan Andreve, creador del sitio, y detalles del proyecto.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Sobre el creador | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html" class="activo" aria-current="page">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+        <section class="section" aria-labelledby="titulo-pagina">
+            <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> › <span aria-current="page">Sobre el creador</span></nav>
+            <div class="perfil">
+                <!-- Foto con sticker posicionado de forma absoluta -->
+                <div class="perfil-foto">
+                    <img src="IMG/creador.svg" width="320" height="320" alt="Avatar ilustrado de Nathan Andreve con lentes y una laptop">
+                    <span class="perfil-sticker">¡Hola! 👋</span>
+                </div>
+                <div>
+                    <span class="eyebrow">Creador del sitio</span>
+                    <h1 id="titulo-pagina">Nathan Andreve</h1>
+                    <p class="lead">Estudiante de la Licenciatura en Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá.</p>
+                    <p>Me interesa el desarrollo de software y, en especial, la forma en que las personas interactúan con la tecnología. Disfruto convertir ideas en sitios web y aplicaciones que sean útiles, ordenados y fáciles de usar. Durante mi formación he trabajado con HTML, CSS, JavaScript y bases de datos, y busco seguir creciendo en el diseño de interfaces y en la gestión de proyectos de software.</p>
+                    <p>Creé <strong>Pixel &amp; Persona</strong> para reunir, en un solo lugar, los conceptos esenciales del diseño UX/UI y aplicarlos en el propio sitio.</p>
+                    <dl class="datos">
+                        <div><dt>Cédula</dt><dd>8-1050-702</dd></div>
+                        <div><dt>Grupo</dt><dd>1GS124</dd></div>
+                        <div><dt>Asignatura</dt><dd>Desarrollo de Software V</dd></div>
+                        <div><dt>Profesor</dt><dd>Ing. José Javier Chirú F.</dd></div>
+                        <div><dt>Facultad</dt><dd>Ingeniería de Sistemas Computacionales</dd></div>
+                        <div><dt>Universidad</dt><dd>Universidad Tecnológica de Panamá</dd></div>
+                    </dl>
+                    <p>
+                        <span class="etiqueta">HTML5</span><span class="etiqueta">CSS3</span><span class="etiqueta">JavaScript</span><span class="etiqueta etiqueta-coral">Diseño responsivo</span><span class="etiqueta etiqueta-menta">Git y GitHub</span><span class="etiqueta etiqueta-amarilla">UX/UI</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-proyecto">
+            <h2 id="titulo-proyecto">Sobre este proyecto</h2>
+            <div class="grid-2">
+                <div>
+                    <p>Sitio web desarrollado como <strong>Parcial 2</strong> de Desarrollo de Software V, con la temática <em>Diseño de Experiencia de Usuario e Interfaces (UX/UI)</em>. Está construido con HTML, CSS y JavaScript, sin plantillas ni estilos prediseñados, y aplica los contenidos del Módulo III: selectores, modelo de caja, flotamiento, posicionamiento, Flexbox, Grid y media queries.</p>
+                    <h3>Estructura de archivos</h3>
+<pre class="codigo">Parcial2/
+├── index.html
+├── fundamentos.html
+├── proceso.html
+├── principios.html
+├── herramientas.html
+├── video.html
+├── creador.html
+├── 404.html
+├── css/
+│   └── estilos.css
+├── js/
+│   └── script.js
+└── IMG/
+    └── (ilustraciones SVG)</pre>
+                </div>
+                <div>
+                    <h3>Paleta de colores</h3>
+                    <ul class="muestras">
+                        <li id="color-tinta">Tinta #1E1B3A</li>
+                        <li id="color-violeta">Violeta #5432E8</li>
+                        <li id="color-coral">Coral #FF6B4A</li>
+                        <li id="color-amarillo">Amarillo #FFC74A</li>
+                        <li id="color-menta">Menta #0F8F7C</li>
+                        <li id="color-papel">Papel #FBF8F3</li>
+                    </ul>
+                    <h3>Tipografía</h3>
+                    <p><strong>Poppins</strong> para títulos, por su forma geométrica y amigable, e <strong>Inter</strong> para los textos, por su alta legibilidad en pantalla.</p>
+                    <h3>Ilustraciones</h3>
+                    <p>Todas las ilustraciones del sitio son de elaboración propia en formato SVG, por lo que se ven nítidas en cualquier tamaño de pantalla.</p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="paginacion" aria-label="Páginas anterior y siguiente">
+            <a href="video.html"><span>← Anterior</span>Video explicativo</a>
+            <a class="siguiente" href="index.html"><span>Volver →</span>Inicio</a>
+        </nav>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

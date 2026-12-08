@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="t d">
+  <title id="t">Modelo del Doble Diamante</title>
+  <desc id="d">Dos rombos consecutivos. El primero abarca las fases Descubrir y Definir (el problema correcto); el segundo abarca Desarrollar y Entregar (la solución correcta). Cada rombo se abre (pensamiento divergente) y luego se cierra (pensamiento convergente).</desc>
+  <rect width="640" height="300" rx="22" fill="#fbf8f3"/>
+  <g stroke="#1e1b3a" stroke-width="3" stroke-linejoin="round">
+    <path d="M30 150 L170 50 L170 250 Z" fill="#ffc74a"/>
+    <path d="M170 50 L310 150 L170 250 Z" fill="#ff6b4a"/>
+    <path d="M330 150 L470 50 L470 250 Z" fill="#19b39c"/>
+    <path d="M470 50 L610 150 L470 250 Z" fill="#5432e8"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="122" y="156" font-size="16" fill="#1e1b3a">Descubrir</text>
+    <text x="218" y="156" font-size="16" fill="#1e1b3a">Definir</text>
+    <text x="422" y="156" font-size="16" fill="#1e1b3a">Desarrollar</text>
+    <text x="518" y="156" font-size="16" fill="#ffffff">Entregar</text>
+    <text x="170" y="32" font-size="14" fill="#55526d">El problema correcto</text>
+    <text x="470" y="32" font-size="14" fill="#55526d">La solución correcta</text>
+    <text x="170" y="282" font-size="12" fill="#55526d">diverge  →  converge</text>
+    <text x="470" y="282" font-size="12" fill="#55526d">diverge  →  converge</text>
+  </g>
+  <circle cx="320" cy="150" r="9" fill="#1e1b3a"/>
+</svg>

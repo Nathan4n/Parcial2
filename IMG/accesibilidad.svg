@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-labelledby="t">
+  <title id="t">Ilustración: símbolo universal de accesibilidad rodeado de los principios POUR</title>
+  <circle cx="160" cy="150" r="96" fill="#5432e8" stroke="#1e1b3a" stroke-width="3"/>
+  <circle cx="160" cy="98" r="16" fill="#ffffff"/>
+  <path d="M100 126 h120" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M160 128 v48 M160 176 l-26 46 M160 176 l26 46" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle" stroke="#1e1b3a" stroke-width="2.5">
+    <circle cx="44" cy="58" r="26" fill="#ffc74a"/>
+    <circle cx="276" cy="58" r="26" fill="#ff6b4a"/>
+    <circle cx="44" cy="246" r="26" fill="#19b39c"/>
+    <circle cx="276" cy="246" r="26" fill="#ffffff"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#1e1b3a">
+    <text x="44" y="65">P</text><text x="276" y="65">O</text><text x="44" y="253">U</text><text x="276" y="253">R</text>
+  </g>
+</svg>

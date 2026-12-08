@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="t d">
+  <title id="t">Niveles de fidelidad: boceto, wireframe y mockup</title>
+  <desc id="d">Tres versiones de la misma pantalla de una aplicación móvil: un boceto a mano alzada, un wireframe en escala de grises y un mockup final con colores e imágenes.</desc>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#1e1b3a">
+    <text x="100" y="230">Boceto</text><text x="300" y="230">Wireframe</text><text x="500" y="230">Mockup</text>
+  </g>
+  <!-- Boceto -->
+  <g fill="none" stroke="#55526d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 14 q48 -4 96 2 q3 90 -2 186 q-46 4 -94 -2 q-4 -92 0 -186z" fill="#fffdf8"/>
+    <path d="M66 40 q34 4 68 -2"/>
+    <path d="M66 58 l66 46 M132 58 l-66 46 M66 58 h66 v46 h-66z"/>
+    <path d="M66 122 q28 3 58 -1 M66 138 q30 -2 50 1 M66 154 q22 2 40 0"/>
+    <path d="M74 176 q26 -6 52 0 q2 10 -2 14 q-24 3 -48 -1 q-4 -6 -2 -13z"/>
+  </g>
+  <!-- Wireframe -->
+  <rect x="250" y="14" width="100" height="186" rx="14" fill="#ffffff" stroke="#1e1b3a" stroke-width="2.5"/>
+  <rect x="264" y="34" width="72" height="10" rx="5" fill="#b9b5cc"/>
+  <rect x="264" y="56" width="72" height="50" rx="6" fill="#e4ddd2"/>
+  <path d="M264 56 l72 50 M336 56 l-72 50" stroke="#b9b5cc" stroke-width="2"/>
+  <rect x="264" y="118" width="60" height="8" rx="4" fill="#b9b5cc"/>
+  <rect x="264" y="134" width="72" height="8" rx="4" fill="#d8d4cc"/>
+  <rect x="264" y="150" width="50" height="8" rx="4" fill="#d8d4cc"/>
+  <rect x="272" y="172" width="56" height="18" rx="9" fill="#9a97ad"/>
+  <!-- Mockup -->
+  <rect x="450" y="14" width="100" height="186" rx="14" fill="#1e1b3a" stroke="#1e1b3a" stroke-width="2.5"/>
+  <rect x="456" y="22" width="88" height="170" rx="10" fill="#fbf8f3"/>
+  <rect x="464" y="32" width="50" height="9" rx="4.5" fill="#1e1b3a"/>
+  <circle cx="534" cy="36" r="6" fill="#ff6b4a"/>
+  <rect x="464" y="52" width="72" height="54" rx="8" fill="#5432e8"/>
+  <circle cx="482" cy="70" r="8" fill="#ffc74a"/>
+  <path d="M464 106 l22 -20 14 12 12 -10 24 18z" fill="#19b39c"/>
+  <rect x="464" y="116" width="62" height="8" rx="4" fill="#1e1b3a"/>
+  <rect x="464" y="132" width="72" height="6" rx="3" fill="#b9b5cc"/>
+  <rect x="464" y="144" width="56" height="6" rx="3" fill="#b9b5cc"/>
+  <rect x="470" y="164" width="60" height="20" rx="10" fill="#5432e8"/>
+  <!-- Flechas -->
+  <g stroke="#ff6b4a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M164 107 h66 m-12 -10 l12 10 -12 10"/><path d="M364 107 h66 m-12 -10 l12 10 -12 10"/></g>
+</svg>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Herramientas para diseñar, investigar y evaluar experiencias de usuario, y glosario de términos UX/UI.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Herramientas | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html" class="activo" aria-current="page">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+        <section class="page-intro" aria-labelledby="titulo-pagina">
+            <div>
+                <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> › <span aria-current="page">Herramientas</span></nav>
+                <span class="eyebrow">Módulo 04 · Recursos prácticos</span>
+                <h1 id="titulo-pagina">Herramientas y glosario</h1>
+                <p class="lead">Las herramientas no hacen al diseñador, pero facilitan cada etapa del proceso. Filtra por categoría para encontrar la que necesitas.</p>
+            </div>
+            <img src="IMG/herramientas.svg" width="260" height="240" alt="Caja de herramientas con un lápiz, una regla y una paleta de colores">
+        </section>
+
+        <!-- HERRAMIENTAS con filtro en JavaScript -->
+        <section class="section" aria-labelledby="titulo-herramientas">
+            <h2 id="titulo-herramientas">Herramientas por categoría</h2>
+            <div class="filtros" role="group" aria-label="Filtrar herramientas por categoría">
+                <button class="filtro" type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+                <button class="filtro" type="button" data-filtro="diseno" aria-pressed="false">Diseño y prototipado</button>
+                <button class="filtro" type="button" data-filtro="investigacion" aria-pressed="false">Investigación</button>
+                <button class="filtro" type="button" data-filtro="pruebas" aria-pressed="false">Pruebas y analítica</button>
+                <button class="filtro" type="button" data-filtro="accesibilidad" aria-pressed="false">Accesibilidad</button>
+            </div>
+            <p class="contador" aria-live="polite">Mostrando todas las herramientas.</p>
+
+            <div class="grid-3">
+                <article class="card herramienta" data-categoria="diseno">
+                    <span class="herramienta-logo logo-violeta" aria-hidden="true">Fi</span>
+                    <h3>Figma</h3>
+                    <p>Editor de diseño colaborativo en el navegador para crear interfaces, sistemas de diseño y prototipos interactivos.</p>
+                    <span class="etiqueta">Diseño y prototipado</span>
+                </article>
+                <article class="card herramienta" data-categoria="diseno">
+                    <span class="herramienta-logo logo-menta" aria-hidden="true">Pe</span>
+                    <h3>Penpot</h3>
+                    <p>Alternativa de código abierto para diseñar y prototipar, basada en estándares web.</p>
+                    <span class="etiqueta">Diseño y prototipado</span>
+                </article>
+                <article class="card herramienta" data-categoria="diseno">
+                    <span class="herramienta-logo logo-amarillo" aria-hidden="true">Sk</span>
+                    <h3>Sketch</h3>
+                    <p>Aplicación de diseño de interfaces para macOS, pionera en el trabajo con símbolos reutilizables.</p>
+                    <span class="etiqueta">Diseño y prototipado</span>
+                </article>
+                <article class="card herramienta" data-categoria="diseno">
+                    <span class="herramienta-logo logo-tinta" aria-hidden="true">Ba</span>
+                    <h3>Balsamiq</h3>
+                    <p>Crea wireframes de baja fidelidad con apariencia de boceto, ideales para las primeras ideas.</p>
+                    <span class="etiqueta">Diseño y prototipado</span>
+                </article>
+                <article class="card herramienta" data-categoria="investigacion">
+                    <span class="herramienta-logo logo-amarillo" aria-hidden="true">Mi</span>
+                    <h3>Miro</h3>
+                    <p>Pizarra digital para mapas de empatía, recorridos de usuario y sesiones de lluvia de ideas en equipo.</p>
+                    <span class="etiqueta etiqueta-amarilla">Investigación</span>
+                </article>
+                <article class="card herramienta" data-categoria="investigacion">
+                    <span class="herramienta-logo logo-coral" aria-hidden="true">Ow</span>
+                    <h3>Optimal Workshop</h3>
+                    <p>Plataforma para card sorting y tree testing, útil para definir la arquitectura de la información.</p>
+                    <span class="etiqueta etiqueta-amarilla">Investigación</span>
+                </article>
+                <article class="card herramienta" data-categoria="investigacion">
+                    <span class="herramienta-logo logo-violeta" aria-hidden="true">Gf</span>
+                    <h3>Google Forms</h3>
+                    <p>Formularios gratuitos para encuestas y cuestionarios de investigación con usuarios.</p>
+                    <span class="etiqueta etiqueta-amarilla">Investigación</span>
+                </article>
+                <article class="card herramienta" data-categoria="pruebas">
+                    <span class="herramienta-logo logo-coral" aria-hidden="true">Ma</span>
+                    <h3>Maze</h3>
+                    <p>Pruebas de usabilidad remotas sobre prototipos, con métricas de éxito y mapas de clics.</p>
+                    <span class="etiqueta etiqueta-coral">Pruebas y analítica</span>
+                </article>
+                <article class="card herramienta" data-categoria="pruebas">
+                    <span class="herramienta-logo logo-tinta" aria-hidden="true">Hj</span>
+                    <h3>Hotjar</h3>
+                    <p>Mapas de calor y grabaciones de sesiones para entender cómo navegan las personas por un sitio.</p>
+                    <span class="etiqueta etiqueta-coral">Pruebas y analítica</span>
+                </article>
+                <article class="card herramienta" data-categoria="pruebas">
+                    <span class="herramienta-logo logo-amarillo" aria-hidden="true">GA</span>
+                    <h3>Google Analytics</h3>
+                    <p>Analítica web: visitas, páginas más vistas, recorridos y tasas de abandono.</p>
+                    <span class="etiqueta etiqueta-coral">Pruebas y analítica</span>
+                </article>
+                <article class="card herramienta" data-categoria="accesibilidad">
+                    <span class="herramienta-logo logo-menta" aria-hidden="true">Wa</span>
+                    <h3>WAVE</h3>
+                    <p>Evaluador de accesibilidad de WebAIM que señala errores de contraste, etiquetas y estructura.</p>
+                    <span class="etiqueta etiqueta-menta">Accesibilidad</span>
+                </article>
+                <article class="card herramienta" data-categoria="accesibilidad">
+                    <span class="herramienta-logo logo-violeta" aria-hidden="true">Lh</span>
+                    <h3>Lighthouse</h3>
+                    <p>Auditoría integrada en las herramientas de desarrollo de Chrome: accesibilidad, rendimiento y buenas prácticas.</p>
+                    <span class="etiqueta etiqueta-menta">Accesibilidad</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ACCESIBILIDAD: imagen + texto con Grid -->
+        <section class="section" id="accesibilidad" aria-labelledby="titulo-accesibilidad">
+            <div class="grid-2">
+                <figure class="marco">
+                    <img src="IMG/accesibilidad.svg" width="320" height="300" alt="Símbolo universal de accesibilidad rodeado por las letras P, O, U y R">
+                    <figcaption>Los cuatro principios de las pautas WCAG.</figcaption>
+                </figure>
+                <div>
+                    <span class="eyebrow">Diseñar para todas las personas</span>
+                    <h2 id="titulo-accesibilidad">Accesibilidad: los principios POUR</h2>
+                    <p>Las <strong>Pautas de Accesibilidad para el Contenido Web (WCAG)</strong> del W3C organizan sus criterios en cuatro principios:</p>
+                    <ul>
+                        <li><strong>Perceptible:</strong> la información se puede percibir por más de un sentido (por ejemplo, imágenes con texto alternativo).</li>
+                        <li><strong>Operable:</strong> todo se puede usar con teclado y hay tiempo suficiente para leer.</li>
+                        <li><strong>Comprensible:</strong> textos claros y un comportamiento predecible.</li>
+                        <li><strong>Robusto:</strong> el código funciona con distintos navegadores y tecnologías de apoyo.</li>
+                    </ul>
+                    <p>Para textos normales se recomienda un contraste mínimo de <strong>4.5:1</strong> entre el texto y el fondo (nivel AA).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GLOSARIO: panel con overflow: auto -->
+        <section class="section" id="glosario" aria-labelledby="titulo-glosario">
+            <h2 id="titulo-glosario">Glosario de términos</h2>
+            <p>Desplázate dentro del recuadro para consultar todos los términos.</p>
+            <dl class="panel-scroll" tabindex="0" aria-label="Lista de términos del glosario">
+                <dt>Accesibilidad</dt>
+                <dd>Práctica de diseñar productos que puedan usar personas con distintas capacidades.</dd>
+                <dt>Affordance</dt>
+                <dd>Característica de un objeto que sugiere cómo usarlo; por ejemplo, un botón con relieve “invita” a ser presionado.</dd>
+                <dt>Arquitectura de la información</dt>
+                <dd>Organización, estructura y etiquetado del contenido para que sea fácil de encontrar.</dd>
+                <dt>Card sorting</dt>
+                <dd>Técnica en la que los usuarios agrupan temas para revelar cómo esperan encontrar la información.</dd>
+                <dt>Carga cognitiva</dt>
+                <dd>Cantidad de esfuerzo mental que exige una interfaz para ser utilizada.</dd>
+                <dt>Customer journey map</dt>
+                <dd>Mapa que representa las etapas, acciones y emociones de un usuario al interactuar con un servicio.</dd>
+                <dt>Heurística</dt>
+                <dd>Regla general que sirve para evaluar la usabilidad de una interfaz.</dd>
+                <dt>Jerarquía visual</dt>
+                <dd>Orden de importancia de los elementos, expresado con tamaño, color, contraste y posición.</dd>
+                <dt>Microinteracción</dt>
+                <dd>Pequeña respuesta del sistema ante una acción, como la animación de un “me gusta”.</dd>
+                <dt>Mockup</dt>
+                <dd>Representación visual estática y detallada de cómo se verá una pantalla.</dd>
+                <dt>Persona</dt>
+                <dd>Perfil ficticio basado en investigación que representa a un grupo de usuarios.</dd>
+                <dt>Prototipo</dt>
+                <dd>Versión interactiva de un diseño que permite probarlo antes de programarlo.</dd>
+                <dt>Responsive design</dt>
+                <dd>Diseño que adapta su distribución al tamaño de la pantalla mediante unidades relativas y media queries.</dd>
+                <dt>Sistema de diseño</dt>
+                <dd>Conjunto de componentes, estilos y reglas reutilizables que garantizan la consistencia de un producto.</dd>
+                <dt>Usabilidad</dt>
+                <dd>Grado en que un producto puede ser usado con eficacia, eficiencia y satisfacción (ISO 9241-11).</dd>
+                <dt>Wireframe</dt>
+                <dd>Esquema de baja fidelidad que muestra la estructura de una pantalla sin detalles visuales.</dd>
+            </dl>
+        </section>
+
+        <nav class="paginacion" aria-label="Páginas anterior y siguiente">
+            <a href="principios.html"><span>← Anterior</span>Principios y heurísticas</a>
+            <a class="siguiente" href="video.html"><span>Siguiente →</span>Video explicativo</a>
+        </nav>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

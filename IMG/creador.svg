@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Avatar ilustrado de Nathan Andreve</title>
+  <rect width="400" height="400" fill="#ece8ff"/>
+  <circle cx="330" cy="70" r="40" fill="#ffc74a"/>
+  <path d="M0 330 q100 -40 200 0 t200 0 v70 H0z" fill="#c9c0ff"/>
+  <!-- Torso -->
+  <path d="M80 400 q0 -110 120 -110 q120 0 120 110z" fill="#5432e8" stroke="#1e1b3a" stroke-width="4"/>
+  <path d="M170 292 l30 34 30 -34" fill="#ffffff" stroke="#1e1b3a" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cuello y cabeza -->
+  <rect x="180" y="240" width="40" height="52" rx="12" fill="#c98a5e" stroke="#1e1b3a" stroke-width="4"/>
+  <ellipse cx="200" cy="190" rx="68" ry="78" fill="#d79a6c" stroke="#1e1b3a" stroke-width="4"/>
+  <!-- Cabello -->
+  <path d="M132 180 q-6 -86 72 -88 q72 2 66 84 q-14 -34 -48 -42 q-36 22 -90 46z" fill="#1e1b3a"/>
+  <!-- Orejas -->
+  <ellipse cx="132" cy="196" rx="10" ry="16" fill="#d79a6c" stroke="#1e1b3a" stroke-width="4"/>
+  <ellipse cx="268" cy="196" rx="10" ry="16" fill="#d79a6c" stroke="#1e1b3a" stroke-width="4"/>
+  <!-- Lentes -->
+  <g fill="#ffffff" fill-opacity=".35" stroke="#1e1b3a" stroke-width="4">
+    <rect x="150" y="178" width="40" height="30" rx="10"/>
+    <rect x="210" y="178" width="40" height="30" rx="10"/>
+  </g>
+  <path d="M190 190 h20" stroke="#1e1b3a" stroke-width="4"/>
+  <circle cx="170" cy="194" r="5" fill="#1e1b3a"/><circle cx="230" cy="194" r="5" fill="#1e1b3a"/>
+  <!-- Sonrisa -->
+  <path d="M180 232 q20 18 40 0" fill="none" stroke="#1e1b3a" stroke-width="4" stroke-linecap="round"/>
+  <!-- Laptop -->
+  <rect x="120" y="330" width="160" height="70" rx="8" fill="#1e1b3a"/>
+  <path d="M190 364 l-12 -8 12 -8 M210 364 l12 -8 -12 -8" stroke="#ffc74a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 4)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-labelledby="t d">
+  <title id="t">El iceberg del diseño: UI arriba, UX debajo</title>
+  <desc id="d">Un iceberg cuya punta visible sobre el agua representa la interfaz de usuario (colores, tipografía, botones) y cuya gran parte sumergida representa la experiencia de usuario (investigación, arquitectura de la información, flujos y estrategia).</desc>
+  <rect width="520" height="440" rx="24" fill="#ece8ff"/>
+  <rect y="150" width="520" height="290" rx="0" fill="#5432e8"/>
+  <path d="M0 150 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 v12 H0z" fill="#7b62f0"/>
+  <!-- Punta (UI) -->
+  <path d="M200 150 L245 70 L268 95 L292 52 L340 150 Z" fill="#ffffff" stroke="#1e1b3a" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Parte sumergida (UX) -->
+  <path d="M200 150 L340 150 L400 230 L380 330 L300 400 L190 380 L130 290 L150 210 Z" fill="#c9c0ff" stroke="#1e1b3a" stroke-width="3" stroke-linejoin="round" opacity=".95"/>
+  <!-- Etiquetas UI -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700">
+    <rect x="356" y="44" width="138" height="34" rx="17" fill="#ff6b4a" stroke="#1e1b3a" stroke-width="2.5"/>
+    <text x="425" y="67" text-anchor="middle" font-size="16" fill="#1e1b3a">UI · lo visible</text>
+    <text x="30" y="60" font-size="13" fill="#1e1b3a">Colores · Tipografía</text>
+    <text x="30" y="80" font-size="13" fill="#1e1b3a">Botones · Íconos</text>
+    <text x="30" y="100" font-size="13" fill="#1e1b3a">Animaciones</text>
+    <rect x="22" y="398" width="160" height="30" rx="15" fill="#ffc74a" stroke="#1e1b3a" stroke-width="2.5"/>
+    <text x="102" y="419" text-anchor="middle" font-size="15" fill="#1e1b3a">UX · lo profundo</text>
+    <g font-size="14" fill="#1e1b3a" text-anchor="middle">
+      <text x="265" y="195">Investigación de usuarios</text>
+      <text x="265" y="230">Arquitectura de información</text>
+      <text x="265" y="265">Flujos y navegación</text>
+      <text x="265" y="300">Usabilidad y accesibilidad</text>
+      <text x="265" y="335">Estrategia y objetivos</text>
+    </g>
+  </g>
+  <g fill="#ffffff" opacity=".6"><circle cx="440" cy="300" r="5"/><circle cx="455" cy="275" r="3"/><circle cx="70" cy="330" r="4"/><circle cx="85" cy="355" r="6"/></g>
+</svg>

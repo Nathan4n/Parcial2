@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="El proceso de diseño UX/UI: Doble Diamante, Design Thinking, investigación, prototipos y pruebas con usuarios.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Proceso de diseño | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html" class="activo" aria-current="page">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+        <section class="page-intro" aria-labelledby="titulo-pagina">
+            <div>
+                <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> › <span aria-current="page">Proceso de diseño</span></nav>
+                <span class="eyebrow">Módulo 02 · Nivel intermedio</span>
+                <h1 id="titulo-pagina">El proceso de diseño</h1>
+                <p class="lead">Un buen diseño no nace de la inspiración repentina: es el resultado de un proceso iterativo de investigar, proponer, probar y mejorar.</p>
+            </div>
+            <img src="IMG/proceso.svg" width="260" height="240" alt="Ciclo con cinco etapas numeradas unidas por una flecha circular que indica iteración">
+        </section>
+
+        <section class="section" aria-labelledby="titulo-diamante">
+            <h2 id="titulo-diamante">El modelo del Doble Diamante</h2>
+            <p>El <strong>Design Council</strong> del Reino Unido presentó en 2005 el <em>Doble Diamante</em>, un modelo que representa el proceso de diseño en dos fases. En cada una el pensamiento primero se <strong>abre</strong> (se exploran muchas ideas) y luego se <strong>cierra</strong> (se elige lo mejor).</p>
+            <figure class="marco">
+                <img src="IMG/doble-diamante.svg" width="640" height="300" alt="Dos rombos consecutivos: el primero con las fases Descubrir y Definir, el segundo con Desarrollar y Entregar">
+                <figcaption>Primero se busca el problema correcto; después, la solución correcta.</figcaption>
+            </figure>
+            <div class="grid-2">
+                <article class="card borde-amarillo">
+                    <h3>1. Descubrir</h3>
+                    <p>Investigar a las personas y su contexto sin suposiciones: entrevistas, observación y análisis de la competencia.</p>
+                </article>
+                <article class="card borde-coral">
+                    <h3>2. Definir</h3>
+                    <p>Sintetizar los hallazgos y formular con claridad el problema que se va a resolver.</p>
+                </article>
+                <article class="card borde-menta">
+                    <h3>3. Desarrollar</h3>
+                    <p>Generar varias soluciones posibles, bocetarlas y construir prototipos.</p>
+                </article>
+                <article class="card borde-violeta">
+                    <h3>4. Entregar</h3>
+                    <p>Probar las soluciones con usuarios, descartar las que no funcionan y lanzar la mejor.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-dt">
+            <h2 id="titulo-dt">Las cinco etapas del Design Thinking</h2>
+            <p>El <em>Design Thinking</em>, difundido por la d.school de la Universidad de Stanford, organiza el trabajo en cinco etapas. No es un camino lineal: en cualquier momento se puede volver a una etapa anterior.</p>
+            <!-- Lista ordenada con contador generado en CSS (::before) -->
+            <ol class="pasos">
+                <li>
+                    <h3>Empatizar</h3>
+                    <p>Conocer a las personas: qué necesitan, qué les frustra y en qué contexto usan el producto.</p>
+                    <span class="etiqueta">Entrevistas</span><span class="etiqueta">Observación</span><span class="etiqueta">Mapa de empatía</span>
+                </li>
+                <li>
+                    <h3>Definir</h3>
+                    <p>Convertir lo aprendido en un enunciado del problema y en perfiles de usuario (<em>personas</em>).</p>
+                    <span class="etiqueta etiqueta-coral">User persona</span><span class="etiqueta etiqueta-coral">Customer journey</span>
+                </li>
+                <li>
+                    <h3>Idear</h3>
+                    <p>Proponer la mayor cantidad de soluciones sin juzgarlas y luego seleccionar las más prometedoras.</p>
+                    <span class="etiqueta etiqueta-amarilla">Lluvia de ideas</span><span class="etiqueta etiqueta-amarilla">Card sorting</span>
+                </li>
+                <li>
+                    <h3>Prototipar</h3>
+                    <p>Construir versiones rápidas y baratas de la solución para poder probarlas: desde papel hasta prototipos interactivos.</p>
+                    <span class="etiqueta etiqueta-menta">Bocetos</span><span class="etiqueta etiqueta-menta">Wireframes</span><span class="etiqueta etiqueta-menta">Mockups</span>
+                </li>
+                <li>
+                    <h3>Evaluar</h3>
+                    <p>Observar a personas reales usando el prototipo, medir resultados y decidir qué mejorar.</p>
+                    <span class="etiqueta">Pruebas de usabilidad</span><span class="etiqueta">Test A/B</span>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-fidelidad">
+            <h2 id="titulo-fidelidad">Niveles de fidelidad de un diseño</h2>
+            <p>Durante el proceso, una misma pantalla pasa por distintos niveles de detalle. Comenzar con baja fidelidad permite cambiar de idea rápidamente y sin costo.</p>
+            <figure class="marco">
+                <img src="IMG/fidelidad.svg" width="600" height="240" alt="La misma pantalla de una aplicación en tres versiones: boceto a mano, wireframe en grises y mockup final a color">
+                <figcaption>Boceto → wireframe → mockup: cada paso agrega detalle visual.</figcaption>
+            </figure>
+            <div class="tabla-contenedor">
+                <table>
+                    <caption>Comparación de entregables según su fidelidad</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Entregable</th>
+                            <th scope="col">Qué muestra</th>
+                            <th scope="col">Para qué sirve</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Boceto</th><td>Ideas dibujadas a mano.</td><td>Explorar muchas alternativas en minutos.</td></tr>
+                        <tr><th scope="row">Wireframe</th><td>Estructura y jerarquía en escala de grises.</td><td>Validar la distribución sin distraerse con colores.</td></tr>
+                        <tr><th scope="row">Mockup</th><td>Diseño visual final, estático.</td><td>Aprobar colores, tipografía e imágenes.</td></tr>
+                        <tr><th scope="row">Prototipo</th><td>Pantallas conectadas e interactivas.</td><td>Probar flujos con usuarios antes de programar.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-metodos">
+            <h2 id="titulo-metodos">Métodos de investigación más utilizados</h2>
+            <div class="grid-3">
+                <article class="card">
+                    <span class="etiqueta">Cualitativo</span>
+                    <h3>Entrevistas</h3>
+                    <p>Conversaciones individuales para entender motivaciones y problemas.</p>
+                </article>
+                <article class="card">
+                    <span class="etiqueta etiqueta-coral">Cuantitativo</span>
+                    <h3>Encuestas</h3>
+                    <p>Preguntas a muchas personas para identificar tendencias.</p>
+                </article>
+                <article class="card">
+                    <span class="etiqueta">Cualitativo</span>
+                    <h3>Pruebas de usabilidad</h3>
+                    <p>Se observa a una persona mientras intenta completar tareas concretas.</p>
+                </article>
+                <article class="card">
+                    <span class="etiqueta etiqueta-amarilla">Mixto</span>
+                    <h3>Card sorting</h3>
+                    <p>Los usuarios agrupan temas en tarjetas para definir el menú y la estructura.</p>
+                </article>
+                <article class="card">
+                    <span class="etiqueta etiqueta-coral">Cuantitativo</span>
+                    <h3>Test A/B</h3>
+                    <p>Se comparan dos versiones para saber cuál obtiene mejores resultados.</p>
+                </article>
+                <article class="card">
+                    <span class="etiqueta etiqueta-coral">Cuantitativo</span>
+                    <h3>Analítica web</h3>
+                    <p>Datos de uso reales: páginas visitadas, clics y abandonos.</p>
+                </article>
+            </div>
+            <div class="nota">
+                <span class="nota-icono" aria-hidden="true">🔁</span>
+                <p><strong>Recuerda:</strong> el proceso es iterativo. Después de cada prueba se corrige el diseño y se vuelve a probar con otro grupo pequeño de usuarios.</p>
+            </div>
+        </section>
+
+        <nav class="paginacion" aria-label="Páginas anterior y siguiente">
+            <a href="fundamentos.html"><span>← Anterior</span>Fundamentos</a>
+            <a class="siguiente" href="principios.html"><span>Siguiente →</span>Principios y heurísticas</a>
+        </nav>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

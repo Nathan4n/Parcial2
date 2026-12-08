@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-labelledby="t">
+  <title id="t">Ilustración: lista de verificación de heurísticas con una lupa</title>
+  <rect x="40" y="24" width="200" height="252" rx="16" fill="#ffffff" stroke="#1e1b3a" stroke-width="3"/>
+  <rect x="100" y="12" width="80" height="26" rx="8" fill="#1e1b3a"/>
+  <g stroke="#1e1b3a" stroke-width="2.5">
+    <rect x="62" y="64" width="24" height="24" rx="6" fill="#dcf5f0"/>
+    <rect x="62" y="110" width="24" height="24" rx="6" fill="#dcf5f0"/>
+    <rect x="62" y="156" width="24" height="24" rx="6" fill="#dcf5f0"/>
+    <rect x="62" y="202" width="24" height="24" rx="6" fill="#ffffff"/>
+  </g>
+  <g stroke="#0f8f7c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M67 76 l5 5 10 -10"/><path d="M67 122 l5 5 10 -10"/><path d="M67 168 l5 5 10 -10"/>
+  </g>
+  <g fill="#d8d4cc">
+    <rect x="100" y="70" width="110" height="12" rx="6"/>
+    <rect x="100" y="116" width="90" height="12" rx="6"/>
+    <rect x="100" y="162" width="104" height="12" rx="6"/>
+    <rect x="100" y="208" width="80" height="12" rx="6"/>
+  </g>
+  <circle cx="222" cy="196" r="46" fill="#ece8ff" fill-opacity=".85" stroke="#5432e8" stroke-width="9"/>
+  <path d="M254 230 l40 42" stroke="#1e1b3a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M200 184 a26 26 0 0 1 26 -14" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M280 40 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" fill="#ff6b4a"/>
+</svg>
