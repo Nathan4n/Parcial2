@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pixel &amp; Persona: guía sobre Diseño de Experiencia de Usuario (UX) e Interfaces (UI): fundamentos, proceso, principios y herramientas.">
+    <meta name="author" content="Nathan Andreve">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <!-- Fuentes tipográficas: Poppins (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <!-- CSS externo: un mismo archivo para todas las páginas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Inicio | Pixel &amp; Persona</title>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container header-layout">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="IMG/logo.svg" width="44" height="44" alt="">
+                <span class="brand-text">Pixel &amp; Persona<span class="brand-subtitle">Guía de diseño UX/UI</span></span>
+            </a>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+            <!-- BARRA DE NAVEGACIÓN -->
+            <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <!-- PORTADA: un solo h1 identifica el tema principal de la página -->
+        <section class="hero" aria-labelledby="titulo-portada">
+            <div class="container hero-layout">
+                <div>
+                    <span class="eyebrow">Diseño centrado en las personas</span>
+                    <h1 id="titulo-portada">Diseñar es hacer que lo <span class="resaltado">complejo</span> se sienta <span>simple</span>.</h1>
+                    <p class="lead">Bienvenido a <strong>Pixel &amp; Persona</strong>, una guía sobre el <strong>Diseño de Experiencia de Usuario (UX)</strong> y el <strong>Diseño de Interfaces de Usuario (UI)</strong>: qué son, cómo se trabajan y qué principios convierten un producto digital en algo útil, usable y agradable.</p>
+                    <div class="acciones">
+                        <a class="boton" href="fundamentos.html">Comenzar la guía →</a>
+                        <a class="boton boton-secundario" href="principios.html">Ver los principios</a>
+                    </div>
+                </div>
+                <figure>
+                    <img src="IMG/hero.svg" width="560" height="460" alt="Ilustración de una ventana de navegador: a la izquierda un boceto en gris y a la derecha la interfaz terminada con colores y un cursor que pulsa un botón">
+                    <figcaption>Del boceto a la interfaz final: así evoluciona un diseño.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- RUTA DEL SITIO: tarjetas con Flexbox -->
+        <section class="section container" aria-labelledby="titulo-ruta">
+            <div class="section-heading">
+                <span class="eyebrow">¿Qué encontrarás aquí?</span>
+                <h2 id="titulo-ruta">Una ruta para entender el diseño UX/UI paso a paso.</h2>
+                <p>El contenido está organizado en módulos. Puedes seguirlos en orden o ir directamente al tema que necesites desde el menú superior.</p>
+            </div>
+            <div class="card-list">
+                <article class="card borde-violeta">
+                    <span class="card-numero">01</span>
+                    <img class="card-icono" src="IMG/iceberg-ux-ui.svg" width="56" height="56" alt="">
+                    <h3>Fundamentos</h3>
+                    <p>Qué es UX, qué es UI, en qué se diferencian y cuáles son los elementos que forman una buena experiencia.</p>
+                    <a class="card-enlace" href="fundamentos.html">Explorar fundamentos →</a>
+                </article>
+                <article class="card borde-coral">
+                    <span class="card-numero">02</span>
+                    <img class="card-icono" src="IMG/proceso.svg" width="56" height="56" alt="">
+                    <h3>Proceso de diseño</h3>
+                    <p>Investigar, definir, idear, prototipar y evaluar: las etapas que siguen los equipos de diseño.</p>
+                    <a class="card-enlace" href="proceso.html">Conocer el proceso →</a>
+                </article>
+                <article class="card borde-amarillo">
+                    <span class="card-numero">03</span>
+                    <img class="card-icono" src="IMG/principios.svg" width="56" height="56" alt="">
+                    <h3>Principios</h3>
+                    <p>Las 8 reglas de oro de Shneiderman y las 10 heurísticas de Nielsen, con ejemplos y un cuestionario.</p>
+                    <a class="card-enlace" href="principios.html">Estudiar los principios →</a>
+                </article>
+                <article class="card borde-menta">
+                    <span class="card-numero">04</span>
+                    <img class="card-icono" src="IMG/herramientas.svg" width="56" height="56" alt="">
+                    <h3>Herramientas</h3>
+                    <p>Software para diseñar, investigar y evaluar, además de un glosario con los términos más usados.</p>
+                    <a class="card-enlace" href="herramientas.html">Ver herramientas →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- POR QUÉ IMPORTA: Grid de tres columnas -->
+        <section class="section franja" aria-labelledby="titulo-importancia">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">¿Por qué importa?</span>
+                    <h2 id="titulo-importancia">El buen diseño se nota… y el malo, también.</h2>
+                    <p>Las personas abandonan los productos que les resultan confusos. Estos datos, respaldados por investigaciones, muestran por qué la experiencia de usuario es una prioridad.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="card borde-violeta">
+                        <h3>50 milisegundos</h3>
+                        <p>Es el tiempo aproximado que necesita una persona para formarse una primera impresión visual de una página web.</p>
+                        <p><span class="etiqueta">Lindgaard et al., 2006</span></p>
+                    </article>
+                    <article class="card borde-coral">
+                        <h3>5 usuarios</h3>
+                        <p>Suelen ser suficientes para descubrir la mayoría de los problemas de usabilidad en una ronda de pruebas; luego se corrige y se vuelve a probar.</p>
+                        <p><span class="etiqueta etiqueta-coral">Nielsen, 2000</span></p>
+                    </article>
+                    <article class="card borde-menta">
+                        <h3>1 de cada 6</h3>
+                        <p>Personas en el mundo vive con una discapacidad significativa. Diseñar de forma accesible amplía el alcance de cualquier producto.</p>
+                        <p><span class="etiqueta etiqueta-menta">OMS, 2023</span></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- UX Y UI EN BREVE: contenido principal + cita -->
+        <section class="section container" aria-labelledby="titulo-breve">
+            <div class="grid-2">
+                <div>
+                    <span class="eyebrow">En pocas palabras</span>
+                    <h2 id="titulo-breve">UX es cómo funciona; UI es cómo se ve y se siente.</h2>
+                    <p>La <strong>experiencia de usuario</strong> se ocupa de que el producto resuelva un problema real de forma sencilla. La <strong>interfaz de usuario</strong> traduce esa solución en pantallas claras: colores, tipografía, botones e íconos.</p>
+                    <p>Ambas disciplinas trabajan juntas: una interfaz atractiva no salva un flujo confuso, y un flujo excelente pierde valor si la interfaz no se entiende.</p>
+                    <a class="boton boton-secundario" href="video.html">Ver video explicativo</a>
+                </div>
+                <blockquote class="cita">
+                    <p>El diseño no es solo cómo se ve y cómo se siente. El diseño es cómo funciona.</p>
+                    <cite>Steve Jobs · The New York Times Magazine, 2003</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <section aria-labelledby="pie-autor">
+                <h2 id="pie-autor">Sobre el creador</h2>
+                <div class="autor">
+                    <img src="IMG/creador.svg" width="80" height="80" alt="Avatar de Nathan Andreve">
+                    <div>
+                        <p><strong>Nathan Andreve</strong> · Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá, interesado en crear productos digitales útiles, accesibles y fáciles de usar.</p>
+                        <p><a href="creador.html">Leer la reseña completa →</a></p>
+                    </div>
+                </div>
+            </section>
+            <nav aria-labelledby="pie-mapa">
+                <h2 id="pie-mapa">Mapa del sitio</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="fundamentos.html">Fundamentos</a></li>
+                    <li><a href="proceso.html">Proceso</a></li>
+                    <li><a href="principios.html">Principios</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                    <li><a href="video.html">Video</a></li>
+                    <li><a href="creador.html">Creador</a></li>
+                </ul>
+            </nav>
+            <section aria-labelledby="pie-ref">
+                <h2 id="pie-ref">Referencias</h2>
+                <ul>
+                    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Nielsen Norman Group</a></li>
+                    <li><a href="https://www.cs.umd.edu/users/ben/goldenrules.html" target="_blank" rel="noopener">Reglas de oro de Shneiderman</a></li>
+                    <li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">Design Council: Doble Diamante</a></li>
+                    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: Pautas WCAG</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="container footer-final">
+            <p>© <span id="anio">2026</span> Nathan Andreve · Parcial 2 · Desarrollo de Software V · Grupo 1GS124</p>
+            <p>Universidad Tecnológica de Panamá · FISC</p>
+        </div>
+    </footer>
+
+    <!-- Botón fijo para volver arriba (position: fixed) -->
+    <button class="boton-arriba" type="button" aria-label="Volver al inicio de la página" title="Volver arriba">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

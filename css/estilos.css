@@ -1,0 +1,1359 @@
+/* ==========================================================================
+   PIXEL & PERSONA · Guía de Diseño UX/UI
+   Hoja de estilos externa (css/estilos.css) enlazada desde todas las páginas.
+   Autor: Nathan Andreve · Cédula 8-1050-702 · Grupo 1GS124
+   Desarrollo de Software V · Prof. Ing. José Javier Chirú F.
+
+   Diseño y estilos de autoría propia, sin plantillas ni frameworks.
+   Los comentarios indican el tema del Módulo III que se aplica en cada bloque.
+
+   Paleta del sitio:
+     #1e1b3a  tinta (texto principal y fondos oscuros)
+     #5432e8  violeta (color principal, enlaces y botones)
+     #ff6b4a  coral (acentos)
+     #ffc74a  amarillo (resaltados)
+     #0f8f7c  verde menta (confirmaciones)
+     #fbf8f3  papel (fondo general)
+   ========================================================================== */
+
+
+/* ---------- 1. Selector universal: modelo de caja ----------
+   box-sizing: border-box hace que width incluya padding y border
+   (tema: width, height y box-sizing). */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ---------- 2. Selectores de etiqueta: estilos base ---------- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fbf8f3;
+    color: #1e1b3a;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;  /* propiedades de fuente */
+    font-size: 17px;
+    line-height: 1.7;                                      /* propiedades de texto */
+}
+
+/* Selector de agrupación: misma familia tipográfica para todos los títulos */
+h1, h2, h3, h4 {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #1e1b3a;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);   /* rem y vw: unidades relativas */
+    font-weight: 700;
+}
+
+h2 {
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: #45425e;
+}
+
+ul, ol {
+    padding-left: 1.3em;   /* em: relativo al tamaño de fuente del elemento */
+    margin-bottom: 1rem;
+    color: #45425e;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+strong {
+    color: #1e1b3a;
+}
+
+/* Imágenes flexibles: nunca más anchas que su contenedor */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ---------- 3. Enlaces y sus estados (pseudoclases) ---------- */
+a:link {
+    color: #5432e8;
+}
+
+a:visited {
+    color: #7a3fb8;
+}
+
+a:hover {
+    color: #c4421f;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #ff6b4a;
+}
+
+/* Indicador visible al navegar con teclado (accesibilidad) */
+a:focus,
+button:focus {
+    outline: 3px solid #ff6b4a;
+    outline-offset: 3px;
+}
+
+/* Selector de atributo: los enlaces externos muestran una flecha */
+a[target="_blank"]::after {
+    content: " ↗";
+    font-size: 0.85em;
+}
+
+
+/* ---------- 4. Contenedor híbrido ----------
+   Porcentaje para el ancho + píxeles como límite + margin auto para centrar
+   (tema: diseños híbridos y diseño fluido). */
+.container {
+    width: 92%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* ---------- 5. Enlace para saltar al contenido ----------
+   position: absolute lo saca del flujo y lo oculta arriba de la pantalla. */
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 1rem;
+    z-index: 100;
+    background-color: #1e1b3a;
+    color: #ffffff;
+    padding: 0.7rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.skip-link:link,
+.skip-link:visited {
+    color: #ffffff;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+
+/* ---------- 6. Encabezado (header) ----------
+   position: sticky: se comporta como relative y luego queda fijo arriba. */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: #fbf8f3;
+    border-bottom: 1px solid #e4ddd2;
+}
+
+/* Flexbox: marca a la izquierda y menú a la derecha */
+.header-layout {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-decoration: none;
+}
+
+.brand:link,
+.brand:visited,
+.brand:hover {
+    color: #1e1b3a;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 44px;
+    height: 44px;
+}
+
+.brand-text {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.brand-subtitle {
+    display: block;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #55526d;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;    /* transformación de texto */
+}
+
+
+/* ---------- 7. Barra de navegación (navbar) ---------- */
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Selector de hijo directo: solo los li que son hijos de la lista */
+.nav-list > li {
+    margin: 0;
+}
+
+/* Selector descendiente: enlaces dentro del menú */
+.nav-list a {
+    display: block;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.nav-list a:link,
+.nav-list a:visited {
+    color: #1e1b3a;
+}
+
+.nav-list a:hover {
+    background-color: #ece8ff;
+    color: #5432e8;
+}
+
+/* Clase para la página actual (estado del sistema visible) */
+.nav-list .activo:link,
+.nav-list .activo:visited {
+    background-color: #1e1b3a;
+    color: #ffffff;
+}
+
+/* Botón del menú: oculto en pantallas grandes (display: none) */
+.menu-boton {
+    display: none;
+    padding: 0.55rem 1rem;
+    border: 2px solid #1e1b3a;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #1e1b3a;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* ---------- 8. Portada (hero) con imagen de fondo ----------
+   background-image + background-size: cover (tema: colores y fondos). */
+.hero {
+    background-image: url("../IMG/fondo-puntos.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid #e4ddd2;
+}
+
+/* Grid de dos columnas: texto e imagen */
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+    padding: 4.5rem 0;
+}
+
+.hero h1 span {
+    color: #5432e8;
+}
+
+/* Resaltado con fondo degradado, como marcador */
+.resaltado {
+    background: linear-gradient(transparent 60%, #ffc74a 60%);
+    padding: 0 0.1em;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #c4421f;
+    margin-bottom: 0.8rem;
+}
+
+.lead {
+    font-size: 1.15rem;
+    max-width: 40rem;
+    margin-top: 1.2rem;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+
+/* ---------- 9. Botones (padding, border y border-radius) ---------- */
+.boton {
+    display: inline-block;
+    padding: 0.85rem 1.5rem;
+    border: 2px solid #5432e8;
+    border-radius: 999px;
+    background-color: #5432e8;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:link,
+.boton:visited {
+    color: #ffffff;
+}
+
+/* position: relative para "levantar" el botón al pasar el puntero */
+.boton:hover {
+    position: relative;
+    top: -2px;
+    background-color: #3f22c9;
+    border-color: #3f22c9;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.boton-secundario {
+    background-color: transparent;
+    border-color: #1e1b3a;
+}
+
+.boton-secundario:link,
+.boton-secundario:visited {
+    color: #1e1b3a;
+}
+
+.boton-secundario:hover {
+    background-color: #1e1b3a;
+    border-color: #1e1b3a;
+}
+
+
+/* ---------- 10. Encabezado de páginas internas ---------- */
+.page-intro {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3.5rem 0 2.5rem;
+    border-bottom: 1px solid #e4ddd2;
+    margin-bottom: 1rem;
+}
+
+.page-intro img {
+    max-width: 260px;
+    justify-self: end;
+}
+
+/* Migas de pan (breadcrumb): ubicación actual dentro del sitio */
+.migas {
+    font-size: 0.88rem;
+    color: #55526d;
+    margin-bottom: 1rem;
+}
+
+.migas a:link,
+.migas a:visited {
+    color: #55526d;
+}
+
+
+/* ---------- 11. Secciones ---------- */
+.section {
+    padding: 3.5rem 0;
+}
+
+.section-heading {
+    max-width: 44rem;
+    margin-bottom: 2rem;
+}
+
+/* Sección que ocupa todo el ancho con fondo distinto */
+.franja {
+    background-color: #f1ece3;
+}
+
+
+/* ---------- 12. Tarjetas con Flexbox ----------
+   flex: 1 1 16rem permite que las tarjetas crezcan y bajen de fila. */
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+/* position: relative convierte la tarjeta en referencia
+   para el número posicionado de forma absoluta. */
+.card {
+    position: relative;
+    flex: 1 1 16rem;
+    padding: 1.6rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 16px;
+}
+
+.card:hover {
+    border-color: #1e1b3a;
+    box-shadow: 6px 6px 0 #1e1b3a;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+/* position: absolute dentro de la tarjeta (esquina superior derecha) */
+.card-numero {
+    position: absolute;
+    top: 1rem;
+    right: 1.2rem;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #e4ddd2;
+}
+
+.card-icono {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 1rem;
+}
+
+.card-enlace {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Variantes de color mediante clases */
+.borde-violeta { border-top: 6px solid #5432e8; }
+.borde-coral   { border-top: 6px solid #ff6b4a; }
+.borde-amarillo { border-top: 6px solid #ffc74a; }
+.borde-menta   { border-top: 6px solid #0f8f7c; }
+
+
+/* ---------- 13. Etiquetas con display: inline-block ---------- */
+.etiqueta {
+    display: inline-block;
+    padding: 0.2rem 0.7rem;
+    margin: 0 0.3rem 0.4rem 0;
+    border-radius: 999px;
+    background-color: #ece8ff;
+    color: #3f22c9;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.etiqueta-coral   { background-color: #ffe7e0; color: #a3341a; }
+.etiqueta-menta   { background-color: #dcf5f0; color: #0b6b5d; }
+.etiqueta-amarilla { background-color: #fff3d6; color: #7a5200; }
+
+
+/* ---------- 14. Grid: rejillas de varias columnas ---------- */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+/* Contenido principal + barra lateral (2fr 1fr), como en el módulo */
+.columnas {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Selector de hijo directo: min-width: 0 evita que el contenido
+   ancho (como una tabla) estire la columna en pantallas pequeñas */
+.columnas > *,
+.grid-2 > *,
+.grid-3 > * {
+    min-width: 0;
+}
+
+/* La barra lateral queda pegada al hacer scroll (sticky) */
+.lateral {
+    position: sticky;
+    top: 6rem;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 16px;
+}
+
+.lateral-separada {
+    margin-top: 3.5rem;
+}
+
+.lateral .boton {
+    margin-top: 0.5rem;
+}
+
+.lateral h2 {
+    font-size: 1.15rem;
+}
+
+.lateral ul {
+    list-style: none;
+    padding: 0;
+}
+
+.lateral li {
+    padding: 0.35rem 0;
+    border-bottom: 1px dashed #e4ddd2;
+}
+
+
+/* ---------- 15. Flotamiento: float y clear ----------
+   La imagen flota a la izquierda y el texto la rodea;
+   .limpiar usa clear: both para volver al flujo normal. */
+.foto-flotante {
+    float: left;
+    width: 42%;
+    margin: 0.3rem 1.8rem 1rem 0;
+    border-radius: 16px;
+    border: 1.5px solid #e4ddd2;
+}
+
+.foto-flotante-derecha {
+    float: right;
+    width: 40%;
+    margin: 0.3rem 0 1rem 1.8rem;
+}
+
+.limpiar {
+    clear: both;
+}
+
+
+/* ---------- 16. Tablas ---------- */
+/* overflow-x: auto agrega desplazamiento solo si la tabla no cabe */
+.tabla-contenedor {
+    overflow-x: auto;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 16px;
+    background-color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+}
+
+caption {
+    padding: 1rem 1.2rem 0;
+    text-align: left;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #55526d;
+}
+
+th, td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #e4ddd2;
+}
+
+thead th {
+    background-color: #1e1b3a;
+    color: #ffffff;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 600;
+}
+
+tbody tr:hover {
+    background-color: #f6f3ff;
+}
+
+
+/* ---------- 17. Cita destacada ---------- */
+.cita {
+    align-self: center;
+    position: relative;
+    padding: 2.2rem 2.2rem 2.2rem 4.5rem;
+    background-color: #1e1b3a;
+    border-radius: 24px;
+}
+
+.cita::before {
+    content: "“";
+    position: absolute;
+    top: 0.2rem;
+    left: 1.3rem;
+    font-family: Georgia, serif;
+    font-size: 5.5rem;
+    line-height: 1;
+    color: #ffc74a;
+}
+
+.cita p {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-size: 1.35rem;
+    color: #ffffff;
+}
+
+.cita cite {
+    font-size: 0.9rem;
+    font-style: normal;
+    color: #d9d5ec;
+}
+
+
+/* ---------- 18. Nota / observación (como las de las diapositivas) ---------- */
+.nota {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 1.2rem 1.4rem;
+    margin: 1.5rem 0;
+    background-color: #fff3d6;
+    border-left: 5px solid #ffc74a;
+    border-radius: 0 12px 12px 0;
+}
+
+.nota-icono {
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+.nota p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ---------- 19. Pasos numerados (contador en ::before) ---------- */
+.pasos {
+    list-style: none;
+    padding: 0;
+    counter-reset: paso;
+}
+
+.pasos > li {
+    position: relative;
+    padding: 1.4rem 1.4rem 1.4rem 5rem;
+    margin-bottom: 1rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 16px;
+    counter-increment: paso;
+}
+
+.pasos > li::before {
+    content: counter(paso);
+    position: absolute;
+    top: 1.3rem;
+    left: 1.3rem;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+    background-color: #5432e8;
+    color: #ffffff;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    line-height: 2.6rem;
+}
+
+.pasos h3 {
+    margin-bottom: 0.3rem;
+}
+
+
+/* ---------- 20. Acordeones nativos (details / summary) ---------- */
+.acordeon {
+    margin-bottom: 0.8rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 14px;
+    overflow: hidden;           /* recorta el contenido a las esquinas redondeadas */
+}
+
+.acordeon[open] {
+    border-color: #5432e8;
+}
+
+.acordeon summary {
+    padding: 1rem 1.3rem;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+
+.acordeon summary:hover {
+    background-color: #f6f3ff;
+}
+
+.acordeon-numero {
+    display: inline-block;
+    width: 2.1rem;
+    height: 2.1rem;
+    margin-right: 0.6rem;
+    border-radius: 8px;
+    background-color: #ece8ff;
+    color: #5432e8;
+    text-align: center;
+    line-height: 2.1rem;
+    font-size: 0.9rem;
+}
+
+.acordeon-contenido {
+    padding: 0 1.3rem 1.2rem 4rem;
+}
+
+.ejemplo {
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    background-color: #dcf5f0;
+    font-size: 0.93rem;
+    color: #1e1b3a;
+}
+
+
+/* ---------- 21. Figuras e imágenes con pie ---------- */
+figure {
+    margin-bottom: 1.5rem;
+}
+
+figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.88rem;
+    color: #55526d;
+    text-align: center;
+}
+
+.marco {
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 20px;
+}
+
+
+/* ---------- 22. Panel con overflow: auto (glosario) ----------
+   Altura fija; si el contenido excede, aparece la barra de desplazamiento. */
+.panel-scroll {
+    height: 26rem;
+    overflow: auto;
+    padding: 1.2rem 1.4rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 16px;
+}
+
+.panel-scroll dt {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 600;
+    color: #1e1b3a;
+}
+
+.panel-scroll dd {
+    margin: 0 0 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed #e4ddd2;
+    color: #45425e;
+    font-size: 0.95rem;
+}
+
+
+/* ---------- 23. Filtros de herramientas (botones + JavaScript) ---------- */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.filtro {
+    padding: 0.5rem 1.1rem;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #1e1b3a;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filtro:hover {
+    border-color: #5432e8;
+}
+
+/* Selector de atributo: el botón seleccionado */
+.filtro[aria-pressed="true"] {
+    background-color: #1e1b3a;
+    border-color: #1e1b3a;
+    color: #ffffff;
+}
+
+.contador {
+    font-size: 0.92rem;
+    color: #55526d;
+}
+
+/* Clase que agrega JavaScript para ocultar elementos */
+.oculto {
+    display: none;
+}
+
+
+/* Logotipo de cada herramienta: círculo con iniciales */
+.herramienta-logo {
+    display: inline-block;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.8rem;
+    border-radius: 12px;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    line-height: 3rem;
+    color: #ffffff;
+}
+
+.logo-violeta  { background-color: #5432e8; }
+.logo-coral    { background-color: #c4421f; }
+.logo-menta    { background-color: #0f8f7c; }
+.logo-tinta    { background-color: #1e1b3a; }
+.logo-amarillo { background-color: #ffc74a; color: #1e1b3a; }
+
+/* Teclas del teclado */
+kbd {
+    display: inline-block;
+    padding: 0 0.4em;
+    border: 1px solid #b9b5cc;
+    border-bottom-width: 3px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.85em;
+    color: #1e1b3a;
+}
+
+
+/* ---------- 24. Cuestionario interactivo ---------- */
+.quiz {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 2px solid #1e1b3a;
+    border-radius: 24px;
+    box-shadow: 8px 8px 0 #1e1b3a;
+}
+
+.quiz-pregunta {
+    padding: 1.2rem 0;
+    border-bottom: 1px dashed #e4ddd2;
+}
+
+.quiz-pregunta legend {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+}
+
+fieldset {
+    border: none;
+}
+
+.quiz label {
+    display: block;
+    padding: 0.6rem 0.9rem;
+    margin-bottom: 0.4rem;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.quiz label:hover {
+    background-color: #f6f3ff;
+    border-color: #5432e8;
+}
+
+/* Selector de atributo para los radio buttons */
+input[type="radio"] {
+    margin-right: 0.6rem;
+    accent-color: #5432e8;
+}
+
+.correcta {
+    background-color: #dcf5f0;
+    border-color: #0f8f7c;
+}
+
+.incorrecta {
+    background-color: #fde4e4;
+    border-color: #c62e2e;
+}
+
+.quiz-resultado {
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    background-color: #ece8ff;
+    font-weight: 600;
+}
+
+.quiz-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.4rem;
+}
+
+button.boton {
+    font-family: inherit;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+button.boton-secundario {
+    color: #1e1b3a;
+}
+
+button.boton-secundario:hover {
+    color: #ffffff;
+}
+
+
+/* ---------- 25. Video adaptable (aspect-ratio 16:9) ---------- */
+.video-marco {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #1e1b3a;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #1e1b3a;
+}
+
+.video-marco iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* ---------- 26. Perfil del creador ---------- */
+.perfil {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.perfil-foto {
+    position: relative;
+}
+
+.perfil-foto img {
+    width: 100%;
+    border: 3px solid #1e1b3a;
+    border-radius: 24px;
+    box-shadow: 10px 10px 0 #ff6b4a;
+}
+
+/* Sticker posicionado de forma absoluta sobre la foto */
+.perfil-sticker {
+    position: absolute;
+    right: -12px;
+    bottom: 22px;
+    padding: 0.4rem 0.9rem;
+    border: 2px solid #1e1b3a;
+    border-radius: 999px;
+    background-color: #ffc74a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transform: rotate(-6deg);
+}
+
+.datos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    margin: 1.5rem 0;
+}
+
+.datos div {
+    padding: 0.8rem 1rem;
+    background-color: #f1ece3;
+    border-radius: 10px;
+}
+
+.datos dt {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #55526d;
+}
+
+.datos dd {
+    font-weight: 600;
+}
+
+/* Muestras de color de la paleta */
+.muestras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    list-style: none;
+    padding: 0;
+}
+
+.muestras li {
+    flex: 1 1 8rem;
+    padding: 4.5rem 0.8rem 0.7rem;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1e1b3a;
+}
+
+/* Selectores de ID: cada muestra tiene un color único */
+#color-tinta    { background: linear-gradient(#1e1b3a 62%, #ffffff 62%); }
+#color-violeta  { background: linear-gradient(#5432e8 62%, #ffffff 62%); }
+#color-coral    { background: linear-gradient(#ff6b4a 62%, #ffffff 62%); }
+#color-amarillo { background: linear-gradient(#ffc74a 62%, #ffffff 62%); }
+#color-menta    { background: linear-gradient(#0f8f7c 62%, #ffffff 62%); }
+#color-papel    { background: linear-gradient(#fbf8f3 62%, #ffffff 62%); }
+
+/* Estructura de archivos en bloque de código */
+.codigo {
+    padding: 1.2rem 1.4rem;
+    background-color: #1e1b3a;
+    color: #e9e6f7;
+    border-radius: 14px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    overflow-x: auto;
+}
+
+
+/* ---------- 27. Navegación entre páginas (anterior / siguiente) ---------- */
+.paginacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem 0 1rem;
+    border-top: 1px solid #e4ddd2;
+}
+
+.paginacion a {
+    display: block;
+    flex: 1 1 14rem;
+    padding: 1rem 1.3rem;
+    border: 1.5px solid #e4ddd2;
+    border-radius: 14px;
+    background-color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.paginacion a:hover {
+    border-color: #5432e8;
+}
+
+.paginacion span {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #55526d;
+}
+
+.paginacion .siguiente {
+    text-align: right;
+}
+
+
+/* ---------- 28. Pie de página (footer) ---------- */
+.site-footer {
+    margin-top: 4rem;
+    background-color: #1e1b3a;
+    color: #d9d5ec;
+}
+
+.footer-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 2.5rem;
+    padding: 3rem 0 2rem;
+}
+
+.site-footer h2 {
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.site-footer p,
+.site-footer li {
+    color: #d9d5ec;
+    font-size: 0.92rem;
+}
+
+.site-footer strong {
+    color: #ffffff;
+}
+
+.site-footer a:link,
+.site-footer a:visited {
+    color: #ffffff;
+}
+
+.site-footer a:hover {
+    color: #ffc74a;
+}
+
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Reseña breve del creador en el footer */
+.autor {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.autor img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #ffc74a;
+    flex-shrink: 0;
+}
+
+.footer-final {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 1.2rem 0;
+    border-top: 1px solid #3a3560;
+    font-size: 0.82rem;
+}
+
+.footer-final p {
+    margin: 0;
+    font-size: 0.82rem;
+}
+
+
+/* ---------- 29. Botón "volver arriba" con position: fixed ----------
+   Permanece en la misma posición de la pantalla aunque se haga scroll. */
+.boton-arriba {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 60;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #1e1b3a;
+    border-radius: 50%;
+    background-color: #ffc74a;
+    color: #1e1b3a;
+    font-size: 1.4rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: none;              /* JavaScript lo muestra al bajar */
+}
+
+.boton-arriba.visible {
+    display: block;
+}
+
+
+/* ---------- 30. Página 404 ---------- */
+.error {
+    min-height: 60vh;          /* vh: porcentaje del alto de la ventana */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.error .acciones {
+    justify-content: center;
+}
+
+.error img {
+    width: 260px;
+    margin-bottom: 1rem;
+}
+
+
+/* ==========================================================================
+   31. MEDIA QUERIES (Responsive Web Design)
+   El breakpoint de 768px responde al comportamiento del contenido:
+   las columnas pasan a una sola y el menú se convierte en botón.
+   ========================================================================== */
+
+/* Pantallas medianas (tabletas en horizontal / portátiles pequeños) */
+@media (max-width: 1024px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-layout > :first-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Pantallas pequeñas (tabletas en vertical y celulares) */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    /* El botón aparece y el menú se oculta hasta que se presione */
+    .menu-boton {
+        display: inline-block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+    }
+
+    .menu.abierto {
+        display: block;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        padding-bottom: 0.5rem;
+    }
+
+    .nav-list a {
+        border-radius: 10px;
+        padding: 0.8rem 1rem;
+    }
+
+    /* Las columnas pasan a una sola */
+    .hero-layout,
+    .page-intro,
+    .columnas,
+    .grid-2,
+    .perfil {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-layout {
+        padding: 3rem 0;
+    }
+
+    .page-intro img {
+        justify-self: start;
+        max-width: 180px;
+    }
+
+    .lateral {
+        position: static;
+    }
+
+    .perfil-foto {
+        max-width: 300px;
+    }
+
+    /* La imagen deja de flotar y ocupa todo el ancho */
+    .foto-flotante,
+    .foto-flotante-derecha {
+        float: none;
+        width: 100%;
+        margin: 0 0 1.5rem;
+    }
+
+    .section {
+        padding: 2.5rem 0;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .grid-3,
+    .datos,
+    .footer-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .acordeon-contenido {
+        padding-left: 1.3rem;
+    }
+
+    .cita {
+        padding: 3.5rem 1.4rem 1.4rem;
+    }
+
+    .quiz {
+        padding: 1.3rem;
+    }
+
+    .brand-subtitle {
+        display: none;
+    }
+}
